@@ -17,7 +17,7 @@
 
 ### Setup
 
-Open the Web.Config file using the following parameters to setup a pre-defined user (when required). If not specified, the credentials must be passed via request header.
+Open the `Web.Config` file using the following parameters to setup a pre-defined user (when required). If not specified, the credentials must be passed via request header.
 
 > `    <appSettings>`  
 > `        <add key="API_CONFIG_SINGLEUSER" value="1" />`  
