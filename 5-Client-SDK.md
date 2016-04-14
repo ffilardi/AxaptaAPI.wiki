@@ -16,7 +16,7 @@ It will generate the proxy classes and models and should looks like this:
 
 ![Project structure](https://axaptaapi.blob.core.windows.net/images/AxaptaAPI_Client-Project.PNG)
 
-Open the class _Program.cs_ and replace the default code by the following:
+Open the class `Program.cs` and replace the default code by the following:
 
 ![Proxy classes and models](https://axaptaapi.blob.core.windows.net/images/AxaptaAPI_Client-Code.PNG)
 
