@@ -12,7 +12,7 @@
 2. Open the project on Visual Studio and configure/update the service references pointing to your AOS/Port;
 3. Rebuild the project to download the external packages automatically.
 
-**Note**: This sample utilizes the _ExpenseServices_ and _UserSessionServices_. Check if both are deployed and enabled on AIF Inbound ports before configure the service reference.
+**Note**: This sample utilizes the `ExpenseServices` and `UserSessionServices`. Check if both are deployed and enabled on AIF Inbound ports before configure the service reference.
 
 
 ### Setup
@@ -26,10 +26,10 @@ Open the `Web.Config` file using the following parameters to setup a pre-defined
 > `        <add key="API_LOGIN_PASSWORD" value="" />`  
 > `    </appSettings>`  
 
-_API_CONFIG_SINGLEUSER_  
+`API_CONFIG_SINGLEUSER`  
 Valid values: "1", "0" or "True" to enable. Blank to disable.  
 
-_API_LOGIN_DOMAIN_, _API_LOGIN_NAME_ and _API_LOGIN_PASSWORD_  
+`API_LOGIN_DOMAIN`, `API_LOGIN_NAME` and `API_LOGIN_PASSWORD`  
 User credentials to be used to connect into AX.
 
 
