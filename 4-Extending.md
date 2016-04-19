@@ -20,6 +20,17 @@ To extend the API functionality and create new controllers, follow the steps bel
 
 > https://\<_your-webapp-url:port_\>/expense/\{expense-number\}
 
-![Calling](https://axaptaapi.blob.core.windows.net/images/AxaptaAPI_Extending_Calling.PNG)
+![Calling](https://axaptaapi.blob.core.windows.net/images/AxaptaAPI_Extending_Calling.PNG)  
 
-Done.
+### Caching
+
+To add Cache functionality on controller operations, only two steps are required. First add the reference to the filters namespace on your controller class:
+
+`using AxaptaApiApp.Filters;`
+
+Then, add the attribute `[CacheFilter]` on top of you method declaration:
+
+`[CacheFilter]`  
+`public async Task<IHttpActionResult> Get([FromUri] string expNumber) { ... }`  
+
+**NOTE:** Use cache carefully. For more information, check the [MemoryCache class documentation](https://msdn.microsoft.com/en-us/library/system.runtime.caching.memorycache(v=vs.110).aspx).  
