@@ -24,6 +24,7 @@ Open the `Web.Config` file using the following parameters to setup a pre-defined
 > `        <add key="API_LOGIN_DOMAIN" value="" />`  
 > `        <add key="API_LOGIN_NAME" value="" />`  
 > `        <add key="API_LOGIN_PASSWORD" value="" />`  
+> `        <add key="API_LOGIN_COMPANY" value="" />`  
 > `    </appSettings>`  
 
 `API_CONFIG_SINGLEUSER`  
@@ -32,6 +33,8 @@ Valid values: "1", "0" or "True" to enable. Blank to disable.
 `API_LOGIN_DOMAIN`, `API_LOGIN_NAME` and `API_LOGIN_PASSWORD`  
 User credentials to be used to connect into AX.
 
+`API_LOGIN_COMPANY`  
+AX company to be used on all requests. If not specified, the default user company will be used instead.
 
 ### Deployment
 
