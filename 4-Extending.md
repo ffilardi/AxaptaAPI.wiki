@@ -8,7 +8,7 @@ To extend the API functionality and create new controllers, follow the steps bel
 
 2 - On Visual Studio, add a _Service Reference_ using the WSDL URL from your AIF service
 
-![Service reference](https://axapta.blob.core.windows.net/api/images/AxaptaAPI_Extending_AddService.png)
+![Service reference](https://axapta.blob.core.windows.net/api/images/AxaptaAPI_Extending_AddingService.png)
 
 3 - Right-click on Controllers folder, select _Add -> Controller_, choose "_Web API 2 Controller - Empty_" and name it as "_ExpenseController_"
 
