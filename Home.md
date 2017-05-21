@@ -2,7 +2,7 @@
 
 AxaptaAPI works as a wrapper, exposing AX 2012 AIF services (SOAP) as RESTful web-services. It can be deployed into a local/on-premises IIS server or on Azure.
 
-![AxaptaAPI diagram](https://axapta.blob.core.windows.net/web/WebAPI_Diagram.png)
+![AxaptaAPI diagram](https://axapta.blob.core.windows.net/web/AxaptaAPI-Diagram.png)
 
 ### Topics
 
