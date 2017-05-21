@@ -27,8 +27,6 @@ AxaptaAPI uses [Swagger](http://swagger.io/) for interactive documentation and c
 
 > https://\<_your-webapp-url:port_\>/swagger
 
-![Swagger](https://axapta.blob.core.windows.net/api/images/Swagger.png)
-
-![Swagger Try-it-out](https://axapta.blob.core.windows.net/api/images/Swagger_TryItOut.png)
+![Swagger](https://axapta.blob.core.windows.net/web/Swagger.jpg)
 
 It's possible to verify the endpoints, response schema, parameters and try it any of the endpoint specifying your own parameters/body.
