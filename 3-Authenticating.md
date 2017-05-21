@@ -5,7 +5,7 @@ If your are not using a default user credential on `Web.Config` file (see [Insta
 **Postman**  
 ![Postman request](https://axapta.blob.core.windows.net/web/Postman-Request.jpg)
 
-**Request Header**  
+**HTTP Request Header**  
 > GET /user HTTP/1.1  
 > Host: localhost:44300  
 > Authorization: Basic Q09OVE9TT1xhZG1pbjpwYXNzQHdvcmQx  
