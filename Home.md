@@ -7,7 +7,6 @@ AxaptaAPI works as a wrapper, exposing AX 2012 AIF services (SOAP) as RESTful we
 ### Topics
 
 [1 Installing](https://github.com/ffilardi/axaptaapi/wiki/1-Installing)  
-[2 Running](https://github.com/ffilardi/axaptaapi/wiki/2-Running)  
-[3 Authenticating](https://github.com/ffilardi/axaptaapi/wiki/3-Authenticating)  
+[2 Setup](https://github.com/ffilardi/AxaptaAPI/wiki/2-Setup)  
+[3 Running](https://github.com/ffilardi/AxaptaAPI/wiki/3-Running)  
 [4 Extending](https://github.com/ffilardi/axaptaapi/wiki/4-Extending)  
-[5 Client SDK](https://github.com/ffilardi/axaptaapi/wiki/5-Client-SDK)  
