@@ -1,5 +1,3 @@
-
-
 ### Service endpoints
 
 There are two controllers available on this sample project. For the `UserSession` controller, there are only one endpoint to be called using GET action:
@@ -14,7 +12,6 @@ For **`Expense`** controller, there are a few more options using different actio
 > https://\<_your-webapp-url:port_\>/expense/{id}  
 > https://\<_your-webapp-url:port_\>/expense/{id}/submit  
 
-`GET` https://localhost:44300/expense/000023
 
 ### Company specific data
 
