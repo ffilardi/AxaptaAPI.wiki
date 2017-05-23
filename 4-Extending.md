@@ -2,23 +2,28 @@
 
 To extend the API functionality and create new controllers, follow the steps below:
 
-1 - Setup and activate your AIF Inboud port for the service you want to wrap
+1 - Setup and activate your AIF Inboud port for the service you want to wrap, and copy the WSDL URI.
 
-![AIF setup](https://axapta.blob.core.windows.net/api/images/AxaptaAPI_Extending_AIFSetup.png)
+![AIF Inbound port setup](https://axapta.blob.core.windows.net/web/AX_AIF_Inbound_Port.jpg)
 
-2 - On Visual Studio, add a _Service Reference_ using the WSDL URL from your AIF service
+2 - On Visual Studio, add a _Service Reference_ using the WSDL URI from your AIF service.
 
-![Service reference](https://axapta.blob.core.windows.net/api/images/AxaptaAPI_Extending_AddingService.png)
+![Service reference](https://axapta.blob.core.windows.net/web/VS-Add_Service_Reference.jpg)
 
 3 - Right-click on Controllers folder, select _Add -> Controller_, choose "_Web API 2 Controller - Empty_" and name it as "_ExpenseController_"
 
 4 - Replace the default code (blank class) by this sample:
 
-![Controller code](https://axapta.blob.core.windows.net/api/images/AxaptaAPI_Extending_Controller.png)
+![Controller code](https://axapta.blob.core.windows.net/web/Controller_Code.jpg)
 
 5 - Rebuild your project, deploy and open the new URL
 
 > https://\<_your-webapp-url:port_\>/expense/\{expense-number\}
+
+`GET` https://localhost:44300/expense/000023
+
+![Expense result sample](https://axapta.blob.core.windows.net/web/Get_Expense_Results_Sample.jpg)
+
 
 ### Caching
 
