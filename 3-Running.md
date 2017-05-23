@@ -6,7 +6,7 @@ There are two controllers available on this sample project. For the `UserSession
 
 `GET` https://localhost:44300/user
 
-For **`Expense`** controller, there are a few more options using different actions (GET, PUT, DELETE, POST).
+For `Expense` controller, there are a few more options using different actions (GET, PUT, DELETE, POST).
 
 > https://\<_your-webapp-url:port_\>/expense/  
 > https://\<_your-webapp-url:port_\>/expense/{id}  
