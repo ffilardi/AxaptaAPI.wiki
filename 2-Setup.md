@@ -46,7 +46,7 @@ Dynamics AX user credentials for Mode 2 (Single-User) or Mode 3 (Trusted Interme
 If you enabled Mode 1 (Multi-User), the credential must be sent via HTTPS header request using the Basic Auth key. The username must include the domain. E.g.:
 
 **Postman Request**  
-![Postman Request](https://axapta.blob.core.windows.net/web/Postman-Request.jpg)
+![Postman Request](https://axaptaapi.blob.core.windows.net/api/Postman-Request.jpg)
 
 **HTTP Request Header** 
  
@@ -63,9 +63,9 @@ When Mode 3 (Third-Party Provider) is enabled, there are two steps to be setup o
 
 The advanced settings are available only for **Enhanced** Inbound Ports - if you have a service port deployed as Basic (created through Service Groups) you need to redeploy it manually.
 
-![Trusted Intermediary Setup](https://axapta.blob.core.windows.net/web/AX-Trusted-Intermediary_1.jpg)
+![Trusted Intermediary Setup](https://axaptaapi.blob.core.windows.net/api/AX-Trusted-Intermediary_1.jpg)
 
-![Trusted Intermediary User](https://axapta.blob.core.windows.net/web/AX-Trusted-Intermediary_2.jpg)
+![Trusted Intermediary User](https://axaptaapi.blob.core.windows.net/api/AX-Trusted-Intermediary_2.jpg)
 
 For more information check this link:
 
@@ -89,6 +89,6 @@ For an account authenticated by Google, for example, the first three lines are:
 
 The '_Network domain_' on AX should match with '_AuthenticationType_' field from API, adn the '_Alias_' field on AX should match with '_Name_' field from API.
 
-![Claims User](https://axapta.blob.core.windows.net/web/AX-Claims_User.jpg)
+![Claims User](https://axaptaapi.blob.core.windows.net/api/AX-Claims_User.jpg)
 
 Set the '_Account type_' to '_Claims user_', select any '_User ID_' and '_User name_' (they are not relevant for the authentication process), check the '_Enabled_' option, define the '_Default company_' and the user roles.
